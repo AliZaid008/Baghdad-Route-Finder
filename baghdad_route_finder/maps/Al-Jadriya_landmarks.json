@@ -1,0 +1,93 @@
+[
+ {
+  "type": "school",
+  "name": "مدرسة ابن الخطيب الإبتدائية للبنين",
+  "name_ar": "",
+  "lat": 33.2897071,
+  "lon": 44.3950829
+ },
+ {
+  "type": "school",
+  "name": "Iraq Aviation Academy",
+  "name_ar": "أكاديمية العراق للطيران",
+  "lat": 33.282093,
+  "lon": 44.3843061
+ },
+ {
+  "type": "school",
+  "name": "School",
+  "name_ar": "",
+  "lat": 33.2820724,
+  "lon": 44.3876992
+ },
+ {
+  "type": "school",
+  "name": "دراسات",
+  "name_ar": "معهد",
+  "lat": 33.2877332,
+  "lon": 44.3858592
+ },
+ {
+  "type": "school",
+  "name": "Knauf Training Center",
+  "name_ar": "",
+  "lat": 33.2667478,
+  "lon": 44.3811017
+ },
+ {
+  "type": "school",
+  "name": "مدرسة تنمية الابداع فرع الجادرية",
+  "name_ar": "",
+  "lat": 33.2887013,
+  "lon": 44.3978077
+ },
+ {
+  "type": "school",
+  "name": "مركز فضاء العراق",
+  "name_ar": "",
+  "lat": 33.2856681,
+  "lon": 44.3839762
+ },
+ {
+  "type": "school",
+  "name": "اعداديه العرفان",
+  "name_ar": "",
+  "lat": 33.2890781,
+  "lon": 44.395104
+ },
+ {
+  "type": "school",
+  "name": "Al takamul school",
+  "name_ar": "مدرسة التكامل",
+  "lat": 33.2819304,
+  "lon": 44.3873084
+ },
+ {
+  "type": "hospital",
+  "name": "Baghdad Hospital Al Karradah Maternity",
+  "name_ar": "",
+  "lat": 33.2832432,
+  "lon": 44.3833078
+ },
+ {
+  "type": "hospital",
+  "name": "Baghdad Hospital Al Chalabi Childresn",
+  "name_ar": "",
+  "lat": 33.2816781,
+  "lon": 44.3832368
+ },
+ {
+  "type": "hospital",
+  "name": "BAGHDAD HOSPITAL AL CHALABI CHILDRENS",
+  "name_ar": "",
+  "lat": 33.2831838,
+  "lon": 44.3833829
+ },
+ {
+  "type": "hospital",
+  "name": "The German Hospital",
+  "name_ar": "المستشفى الالماني",
+  "lat": 33.28104203808387,
+  "lon": 44.39665900626601
+ }
+]

@@ -1,0 +1,1759 @@
+[
+ {
+  "type": "school",
+  "name": "alrayah al arabiya",
+  "name_ar": "",
+  "lat": 33.2994869,
+  "lon": 44.4238064
+ },
+ {
+  "type": "hospital",
+  "name": "BAGHDAD MEDICAL RESEARCH CENTER NUCLEAR",
+  "name_ar": "مستشفى الأمل لعلاج الاورام",
+  "lat": 33.3170749,
+  "lon": 44.4292213
+ },
+ {
+  "type": "hospital",
+  "name": "BAGHDAD HOSPITAL SHAYKH ZAYID",
+  "name_ar": "مستشفى الشيخ زايد",
+  "lat": 33.3164293,
+  "lon": 44.4285336
+ },
+ {
+  "type": "school",
+  "name": "مركز دليلكم للخدمات الجامعية",
+  "name_ar": "",
+  "lat": 33.3098786,
+  "lon": 44.3652294
+ },
+ {
+  "type": "hospital",
+  "name": "BAGHDAD HOSPITAL AL KARRADAH SAINT RAPHAEL",
+  "name_ar": "مستشفى القديس رافائيل (الراهبات)",
+  "lat": 33.3078767,
+  "lon": 44.4231243
+ },
+ {
+  "type": "police",
+  "name": "مديرية حماية الشخصيات",
+  "name_ar": "",
+  "lat": 33.3227475,
+  "lon": 44.3826952
+ },
+ {
+  "type": "hospital",
+  "name": "Al-Jadriya Private Hospital",
+  "name_ar": "مستشفى الجادرية الاهلي",
+  "lat": 33.293916,
+  "lon": 44.423525
+ },
+ {
+  "type": "hospital",
+  "name": "مختبر الدكتور منذر مصطفى",
+  "name_ar": "",
+  "lat": 33.3242375,
+  "lon": 44.4137198
+ },
+ {
+  "type": "hospital",
+  "name": "مستشفى الحارثية الاهلي",
+  "name_ar": "",
+  "lat": 33.3109403,
+  "lon": 44.3646675
+ },
+ {
+  "type": "hospital",
+  "name": "مستشفى الزهور الاهلي",
+  "name_ar": "",
+  "lat": 33.3110272,
+  "lon": 44.365035
+ },
+ {
+  "type": "school",
+  "name": "مدرسة الحارثية الابتدائية",
+  "name_ar": "",
+  "lat": 33.304504,
+  "lon": 44.368491
+ },
+ {
+  "type": "school",
+  "name": "مدرسة الاندلس للبنين",
+  "name_ar": "",
+  "lat": 33.304657,
+  "lon": 44.369376
+ },
+ {
+  "type": "school",
+  "name": "المعهد الطبي التقني \\ المنصور",
+  "name_ar": "",
+  "lat": 33.318887,
+  "lon": 44.365876
+ },
+ {
+  "type": "school",
+  "name": "مدرسة النجف الاشرف الابتدائية",
+  "name_ar": "",
+  "lat": 33.2760398,
+  "lon": 44.3506012
+ },
+ {
+  "type": "hospital",
+  "name": "Saudi Aid",
+  "name_ar": "العيادة الشعبية",
+  "lat": 33.2765028,
+  "lon": 44.3508496
+ },
+ {
+  "type": "hospital",
+  "name": "CPHL",
+  "name_ar": "مختبر الصحة العامة المركزي",
+  "lat": 33.3168441,
+  "lon": 44.4281416
+ },
+ {
+  "type": "school",
+  "name": "المعهد الطبي التقني المنصور",
+  "name_ar": "",
+  "lat": 33.3187216,
+  "lon": 44.363822
+ },
+ {
+  "type": "police",
+  "name": "دائرة التسجيل العقاري العامة",
+  "name_ar": "",
+  "lat": 33.3328485,
+  "lon": 44.4064703
+ },
+ {
+  "type": "school",
+  "name": "مدرسة ثانوية بغداد للبنات",
+  "name_ar": "",
+  "lat": 33.3077539,
+  "lon": 44.3447078
+ },
+ {
+  "type": "school",
+  "name": "ابتدائية دجلة المختلطة",
+  "name_ar": "",
+  "lat": 33.315119,
+  "lon": 44.3549893
+ },
+ {
+  "type": "school",
+  "name": "الزهاوي المسائية",
+  "name_ar": "",
+  "lat": 33.3252733,
+  "lon": 44.3914323
+ },
+ {
+  "type": "school",
+  "name": "متوسطة الفرقان للبنين",
+  "name_ar": "",
+  "lat": 33.2674819,
+  "lon": 44.3480251
+ },
+ {
+  "type": "hospital",
+  "name": "مستشفى جنين الاهلي",
+  "name_ar": "",
+  "lat": 33.2929918,
+  "lon": 44.4063079
+ },
+ {
+  "type": "school",
+  "name": "اليمن سابقا",
+  "name_ar": "مدرسة مرجعيون🏫",
+  "lat": 33.2910528,
+  "lon": 44.4097762
+ },
+ {
+  "type": "hospital",
+  "name": "مستشفى دار النجاة",
+  "name_ar": "",
+  "lat": 33.3095605,
+  "lon": 44.4295087
+ },
+ {
+  "type": "school",
+  "name": "ثانوية اليرموك للبنات",
+  "name_ar": "",
+  "lat": 33.2999459,
+  "lon": 44.3445847
+ },
+ {
+  "type": "school",
+  "name": "مجمع كليات المستنصرية و جامعه ابن سينا",
+  "name_ar": "",
+  "lat": 33.2740945,
+  "lon": 44.3560602
+ },
+ {
+  "type": "school",
+  "name": "مدارس الجوده الاهليه",
+  "name_ar": "",
+  "lat": 33.2914027,
+  "lon": 44.4197491
+ },
+ {
+  "type": "school",
+  "name": "مدرسة ابن الخطيب الإبتدائية للبنين",
+  "name_ar": "",
+  "lat": 33.2897071,
+  "lon": 44.3950829
+ },
+ {
+  "type": "school",
+  "name": "الرجاء الابتدائية",
+  "name_ar": "",
+  "lat": 33.2868216,
+  "lon": 44.349413
+ },
+ {
+  "type": "hospital",
+  "name": "Al Taj hospital",
+  "name_ar": "مستشفى التاج التخصصي",
+  "lat": 33.3205984,
+  "lon": 44.4272838
+ },
+ {
+  "type": "hospital",
+  "name": "مستشفى بغداد للجراحة اليومية",
+  "name_ar": "عيادة بغداد للجراحة اليومية",
+  "lat": 33.3093445,
+  "lon": 44.362779
+ },
+ {
+  "type": "school",
+  "name": "معهد إعداد المعلمات",
+  "name_ar": "",
+  "lat": 33.3077047,
+  "lon": 44.348983
+ },
+ {
+  "type": "school",
+  "name": "كلية الرشيد الجامعة قسم الصيدلة",
+  "name_ar": "",
+  "lat": 33.319298,
+  "lon": 44.4237003
+ },
+ {
+  "type": "school",
+  "name": "Global English Institute",
+  "name_ar": "مدرسة تعليم اللغة الانجليزية",
+  "lat": 33.3085,
+  "lon": 44.3736
+ },
+ {
+  "type": "school",
+  "name": "مدرسة الكفاح",
+  "name_ar": "",
+  "lat": 33.3227993,
+  "lon": 44.3562961
+ },
+ {
+  "type": "hospital",
+  "name": "مستشفى دار السلام الاهلي للعيون",
+  "name_ar": "",
+  "lat": 33.3214695,
+  "lon": 44.3544652
+ },
+ {
+  "type": "hospital",
+  "name": "مستشفى البشارة الاهلي",
+  "name_ar": "",
+  "lat": 33.3016875,
+  "lon": 44.4201078
+ },
+ {
+  "type": "school",
+  "name": "كلية الاسراء الجامعة",
+  "name_ar": "",
+  "lat": 33.3184586,
+  "lon": 44.426384
+ },
+ {
+  "type": "school",
+  "name": "Iraq Aviation Academy",
+  "name_ar": "أكاديمية العراق للطيران",
+  "lat": 33.282093,
+  "lon": 44.3843061
+ },
+ {
+  "type": "hospital",
+  "name": "مستشفى الراهبات رافائيل",
+  "name_ar": "",
+  "lat": 33.3023134,
+  "lon": 44.4244229
+ },
+ {
+  "type": "school",
+  "name": "School",
+  "name_ar": "",
+  "lat": 33.2820724,
+  "lon": 44.3876992
+ },
+ {
+  "type": "school",
+  "name": "دار النبلاء للطفوله",
+  "name_ar": "",
+  "lat": 33.3045063,
+  "lon": 44.4281533
+ },
+ {
+  "type": "hospital",
+  "name": "Al-Karama teaching hospital",
+  "name_ar": "مستشفى الكرامة",
+  "lat": 33.330973,
+  "lon": 44.3788278
+ },
+ {
+  "type": "police",
+  "name": "Federal Police Command",
+  "name_ar": "قيادة قوات الشرطة الاتحادية",
+  "lat": 33.2984185,
+  "lon": 44.3599162
+ },
+ {
+  "type": "school",
+  "name": "AMIDEAST",
+  "name_ar": "",
+  "lat": 33.3091491,
+  "lon": 44.3732506
+ },
+ {
+  "type": "hospital",
+  "name": "المركز العراقي الالماني",
+  "name_ar": "",
+  "lat": 33.3054269,
+  "lon": 44.3649988
+ },
+ {
+  "type": "school",
+  "name": "Al Haifa Elementary School",
+  "name_ar": "",
+  "lat": 33.3179684,
+  "lon": 44.4264818
+ },
+ {
+  "type": "school",
+  "name": "مدرسة عتبة بن غزوان",
+  "name_ar": "",
+  "lat": 33.3210689,
+  "lon": 44.3901405
+ },
+ {
+  "type": "hospital",
+  "name": "المركز الصحي في الصالحية",
+  "name_ar": "",
+  "lat": 33.3252669,
+  "lon": 44.3928843
+ },
+ {
+  "type": "police",
+  "name": "دائرة احوال الكرخ",
+  "name_ar": "",
+  "lat": 33.3014982,
+  "lon": 44.3550959
+ },
+ {
+  "type": "school",
+  "name": "دراسات",
+  "name_ar": "معهد",
+  "lat": 33.2877332,
+  "lon": 44.3858592
+ },
+ {
+  "type": "hospital",
+  "name": "Al-Khadra'a Hospital",
+  "name_ar": "مستشفى الخضراء الأهلي",
+  "lat": 33.2890635,
+  "lon": 44.4079615
+ },
+ {
+  "type": "school",
+  "name": "Al bayan university",
+  "name_ar": "جامعة البيان",
+  "lat": 33.2662253,
+  "lon": 44.3540982
+ },
+ {
+  "type": "school",
+  "name": "Knauf Training Center",
+  "name_ar": "",
+  "lat": 33.2667478,
+  "lon": 44.3811017
+ },
+ {
+  "type": "hospital",
+  "name": "مجمع الجيبه جي الطبي",
+  "name_ar": "",
+  "lat": 33.3074385,
+  "lon": 44.3668318
+ },
+ {
+  "type": "hospital",
+  "name": "Ibn rushd hospital",
+  "name_ar": "مستشفى إبن رشد للطب النفسي",
+  "lat": 33.3180821,
+  "lon": 44.4259302
+ },
+ {
+  "type": "hospital",
+  "name": "مستشفى السعدون الاهلي",
+  "name_ar": "",
+  "lat": 33.3177473,
+  "lon": 44.4217308
+ },
+ {
+  "type": "police",
+  "name": "المرور",
+  "name_ar": "",
+  "lat": 33.3289915,
+  "lon": 44.3547953
+ },
+ {
+  "type": "school",
+  "name": "Scope Center for English language",
+  "name_ar": "سكوب سنتر لتعليم اللغة الانكليزية",
+  "lat": 33.2893558,
+  "lon": 44.4084457
+ },
+ {
+  "type": "school",
+  "name": "متوسطة الرصافه للبنين",
+  "name_ar": "",
+  "lat": 33.335139,
+  "lon": 44.3995369
+ },
+ {
+  "type": "school",
+  "name": "اعدادية الوثبة للبنات",
+  "name_ar": "مدرسة الوثبة للبنات",
+  "lat": 33.3282765,
+  "lon": 44.3885515
+ },
+ {
+  "type": "school",
+  "name": "al hiah al iraq",
+  "name_ar": "الهيئة العراقيه للحاسبات والمعلومات",
+  "lat": 33.3082517,
+  "lon": 44.4292431
+ },
+ {
+  "type": "school",
+  "name": "intermediate school for boys",
+  "name_ar": "اعدادية الشرقية للبنين",
+  "lat": 33.3003656,
+  "lon": 44.4283806
+ },
+ {
+  "type": "school",
+  "name": "مدرسة تنمية الابداع فرع الجادرية",
+  "name_ar": "",
+  "lat": 33.2887013,
+  "lon": 44.3978077
+ },
+ {
+  "type": "police",
+  "name": "مركز شرطة احداث الرصافة",
+  "name_ar": "",
+  "lat": 33.3243895,
+  "lon": 44.4186561
+ },
+ {
+  "type": "school",
+  "name": "مدرسة التنمية والابداع الابتدائية المختلطة",
+  "name_ar": "",
+  "lat": 33.3243689,
+  "lon": 44.3573345
+ },
+ {
+  "type": "school",
+  "name": "مركز فضاء العراق",
+  "name_ar": "",
+  "lat": 33.2856681,
+  "lon": 44.3839762
+ },
+ {
+  "type": "school",
+  "name": "Al-rowad For Education",
+  "name_ar": "معهد الرواد العلمي",
+  "lat": 33.3192239,
+  "lon": 44.3562753
+ },
+ {
+  "type": "hospital",
+  "name": "Al Oluia private hospital",
+  "name_ar": "مستشفى العلوية الاهلي",
+  "lat": 33.3106672,
+  "lon": 44.4266885
+ },
+ {
+  "type": "hospital",
+  "name": "Princesses Hospital",
+  "name_ar": "مستشفى الاميرات",
+  "lat": 33.3034277,
+  "lon": 44.3677433
+ },
+ {
+  "type": "school",
+  "name": "المركز العراقي لتطوير الشباب",
+  "name_ar": "",
+  "lat": 33.2905882,
+  "lon": 44.4105043
+ },
+ {
+  "type": "school",
+  "name": "متوسطة أبي القاسم(ص)",
+  "name_ar": "",
+  "lat": 33.2707086,
+  "lon": 44.4261767
+ },
+ {
+  "type": "school",
+  "name": "مدرسة التنمية والابداع",
+  "name_ar": "",
+  "lat": 33.3245685,
+  "lon": 44.3560171
+ },
+ {
+  "type": "school",
+  "name": "al-zhawe",
+  "name_ar": "الزهاوي",
+  "lat": 33.3260042,
+  "lon": 44.4275412
+ },
+ {
+  "type": "hospital",
+  "name": "ali moneeb laboratory",
+  "name_ar": "مختبر علي منيب",
+  "lat": 33.3090756,
+  "lon": 44.363405
+ },
+ {
+  "type": "school",
+  "name": "الثانويه النظامية",
+  "name_ar": "",
+  "lat": 33.3223298,
+  "lon": 44.4153728
+ },
+ {
+  "type": "school",
+  "name": "UCMAS",
+  "name_ar": "تنمية الإبداع",
+  "lat": 33.3245381,
+  "lon": 44.3570671
+ },
+ {
+  "type": "hospital",
+  "name": "عيادة دكتور حيدر",
+  "name_ar": "",
+  "lat": 33.3192921,
+  "lon": 44.3925035
+ },
+ {
+  "type": "school",
+  "name": "amr al mokhtar high school",
+  "name_ar": "ثانوية عمر المختار",
+  "lat": 33.3250312,
+  "lon": 44.391236
+ },
+ {
+  "type": "school",
+  "name": "إعدادية الرسالة للبنات",
+  "name_ar": "",
+  "lat": 33.314414,
+  "lon": 44.355148
+ },
+ {
+  "type": "hospital",
+  "name": "مضمد",
+  "name_ar": "",
+  "lat": 33.2855775,
+  "lon": 44.402647
+ },
+ {
+  "type": "school",
+  "name": "اعداديه العرفان",
+  "name_ar": "",
+  "lat": 33.2890781,
+  "lon": 44.395104
+ },
+ {
+  "type": "school",
+  "name": "مدرسة الرائد للبنين",
+  "name_ar": "",
+  "lat": 33.3261672,
+  "lon": 44.3612668
+ },
+ {
+  "type": "hospital",
+  "name": "مركز ابن سينا الطبي",
+  "name_ar": "",
+  "lat": 33.3115682,
+  "lon": 44.3663615
+ },
+ {
+  "type": "hospital",
+  "name": "الدكتور وميض قيس السماك",
+  "name_ar": "",
+  "lat": 33.3115522,
+  "lon": 44.3662771
+ },
+ {
+  "type": "hospital",
+  "name": "عيادة الوركاء",
+  "name_ar": "",
+  "lat": 33.3097782,
+  "lon": 44.366316
+ },
+ {
+  "type": "school",
+  "name": "Primary School",
+  "name_ar": "مدرسة الدراية الابتدائية المختلطة",
+  "lat": 33.309756,
+  "lon": 44.3680277
+ },
+ {
+  "type": "school",
+  "name": "روضة هنا لنكبر الاهلية",
+  "name_ar": "",
+  "lat": 33.3102741,
+  "lon": 44.3694484
+ },
+ {
+  "type": "school",
+  "name": "Al takamul school",
+  "name_ar": "مدرسة التكامل",
+  "lat": 33.2819304,
+  "lon": 44.3873084
+ },
+ {
+  "type": "school",
+  "name": "ست رجاء ام العربي",
+  "name_ar": "",
+  "lat": 33.301956,
+  "lon": 44.3481884
+ },
+ {
+  "type": "school",
+  "name": "School Baghdad",
+  "name_ar": "متوسطة بغداد",
+  "lat": 33.2897322,
+  "lon": 44.4095749
+ },
+ {
+  "type": "school",
+  "name": "مدرسة تغريد الاهلية",
+  "name_ar": "",
+  "lat": 33.2952193,
+  "lon": 44.3500077
+ },
+ {
+  "type": "police",
+  "name": "Police",
+  "name_ar": "",
+  "lat": 33.3242854,
+  "lon": 44.4185333
+ },
+ {
+  "type": "school",
+  "name": "Baghdad Int School",
+  "name_ar": "مدرسة بغداد الدولية",
+  "lat": 33.286827,
+  "lon": 44.416332
+ },
+ {
+  "type": "police",
+  "name": "معسكر البيجية;معسر البيجية الثاني;مقر البجيه الثانيه",
+  "name_ar": "معسكر اليجية الثاني",
+  "lat": 33.3275992,
+  "lon": 44.3620211
+ },
+ {
+  "type": "school",
+  "name": "Alrawan school",
+  "name_ar": "مدرسة الروان",
+  "lat": 33.2900418,
+  "lon": 44.4153735
+ },
+ {
+  "type": "hospital",
+  "name": "الفرات الاهليه",
+  "name_ar": "مستشهى الرافدين الاهلي",
+  "lat": 33.3187009,
+  "lon": 44.4282474
+ },
+ {
+  "type": "school",
+  "name": "ثانوية العقيدة",
+  "name_ar": "",
+  "lat": 33.3265864,
+  "lon": 44.4076904
+ },
+ {
+  "type": "hospital",
+  "name": "maknoon",
+  "name_ar": "مجمع مكنون الطبي",
+  "lat": 33.3114582,
+  "lon": 44.367927
+ },
+ {
+  "type": "hospital",
+  "name": "Alkarama Dental Center",
+  "name_ar": "مركز الكرامة التخصصي لطب الاسنان",
+  "lat": 33.3323647,
+  "lon": 44.3780783
+ },
+ {
+  "type": "hospital",
+  "name": "Micro Lab",
+  "name_ar": "مختبر مايكرو",
+  "lat": 33.3246649,
+  "lon": 44.3468015
+ },
+ {
+  "type": "hospital",
+  "name": "مستشفى الجراح الاهلية",
+  "name_ar": "",
+  "lat": 33.3144312,
+  "lon": 44.4265191
+ },
+ {
+  "type": "school",
+  "name": "معهد سلسبيل",
+  "name_ar": "",
+  "lat": 33.3090643,
+  "lon": 44.4259574
+ },
+ {
+  "type": "school",
+  "name": "مدرسة المنصور التاسيسية الابتدائية المختلطة",
+  "name_ar": "",
+  "lat": 33.3177835,
+  "lon": 44.3681359
+ },
+ {
+  "type": "police",
+  "name": "Al Salhiyah Police Station",
+  "name_ar": "مركز شرطة الصالحية",
+  "lat": 33.3176912,
+  "lon": 44.3931091
+ },
+ {
+  "type": "police",
+  "name": "تكنولوجيا",
+  "name_ar": "تكنولوجيا المعلومات",
+  "lat": 33.297485,
+  "lon": 44.3594193
+ },
+ {
+  "type": "hospital",
+  "name": "عوينات الشمس",
+  "name_ar": "",
+  "lat": 33.325727,
+  "lon": 44.4109108
+ },
+ {
+  "type": "hospital",
+  "name": "د.فاطمة مركز السلام لتخطيط الدماغ",
+  "name_ar": "",
+  "lat": 33.3057722,
+  "lon": 44.3664613
+ },
+ {
+  "type": "hospital",
+  "name": "مركز فيتان لزراعة الشعر",
+  "name_ar": "",
+  "lat": 33.3172856,
+  "lon": 44.3446521
+ },
+ {
+  "type": "school",
+  "name": "متوسطة بغداد للبنات",
+  "name_ar": "",
+  "lat": 33.2911095,
+  "lon": 44.4087642
+ },
+ {
+  "type": "school",
+  "name": "ثانويه الحارثيه",
+  "name_ar": "",
+  "lat": 33.3044021,
+  "lon": 44.3644836
+ },
+ {
+  "type": "hospital",
+  "name": "Baghdad Hospital Al Jahrah and Al Arabi",
+  "name_ar": "مستشفى الجراح الأهلي",
+  "lat": 33.3142246,
+  "lon": 44.4270598
+ },
+ {
+  "type": "hospital",
+  "name": "قاعة نيرة الاوقاتي",
+  "name_ar": "",
+  "lat": 33.3154738,
+  "lon": 44.4276526
+ },
+ {
+  "type": "hospital",
+  "name": "YARMUK HOSPITAL",
+  "name_ar": "",
+  "lat": 33.2938619,
+  "lon": 44.3522733
+ },
+ {
+  "type": "hospital",
+  "name": "Ibn Sina general hospital",
+  "name_ar": "",
+  "lat": 33.3117532,
+  "lon": 44.4065492
+ },
+ {
+  "type": "police",
+  "name": "Baghdad Karkh Police Directorate",
+  "name_ar": "",
+  "lat": 33.2995159,
+  "lon": 44.3510771
+ },
+ {
+  "type": "hospital",
+  "name": "Ibn Al-Bitar Hospital",
+  "name_ar": "مستشفى ابن البيطار لجراحة القلب",
+  "lat": 33.3276754,
+  "lon": 44.3886973
+ },
+ {
+  "type": "hospital",
+  "name": "Hospital",
+  "name_ar": "",
+  "lat": 33.3027665,
+  "lon": 44.3900925
+ },
+ {
+  "type": "police",
+  "name": "Police",
+  "name_ar": "",
+  "lat": 33.3208106,
+  "lon": 44.4184649
+ },
+ {
+  "type": "hospital",
+  "name": "Al taj speical",
+  "name_ar": "التاج الاهلي",
+  "lat": 33.3212883,
+  "lon": 44.427165
+ },
+ {
+  "type": "hospital",
+  "name": "BAGHDAD HOSPITAL POLICE",
+  "name_ar": "",
+  "lat": 33.3238341,
+  "lon": 44.429993
+ },
+ {
+  "type": "hospital",
+  "name": "Baghdad Hospital Al Quds",
+  "name_ar": "",
+  "lat": 33.2938529,
+  "lon": 44.3536493
+ },
+ {
+  "type": "hospital",
+  "name": "Arab Children's Hospital (Former)",
+  "name_ar": "مستشفى الطفل العربي سابقاً",
+  "lat": 33.3203062,
+  "lon": 44.4003733
+ },
+ {
+  "type": "hospital",
+  "name": "Baghdad Hospital Saddam Husayn Cardiac Center",
+  "name_ar": "",
+  "lat": 33.3269605,
+  "lon": 44.3880379
+ },
+ {
+  "type": "hospital",
+  "name": "Baghdad Hospital Al Karradah Maternity",
+  "name_ar": "",
+  "lat": 33.2832432,
+  "lon": 44.3833078
+ },
+ {
+  "type": "hospital",
+  "name": "Baghdad Hospital Al Chalabi Childresn",
+  "name_ar": "",
+  "lat": 33.2816781,
+  "lon": 44.3832368
+ },
+ {
+  "type": "hospital",
+  "name": "Baghdad Hospital As Salam",
+  "name_ar": "",
+  "lat": 33.3173074,
+  "lon": 44.428896
+ },
+ {
+  "type": "hospital",
+  "name": "Baghdad Hospital Faydi",
+  "name_ar": "",
+  "lat": 33.3087831,
+  "lon": 44.4288933
+ },
+ {
+  "type": "hospital",
+  "name": "Baghdad Hospital Al Alwiyah Maternity Teaching",
+  "name_ar": "",
+  "lat": 33.3130443,
+  "lon": 44.4263211
+ },
+ {
+  "type": "hospital",
+  "name": "Baghdad Hospital Samarri",
+  "name_ar": "",
+  "lat": 33.3177927,
+  "lon": 44.426077
+ },
+ {
+  "type": "hospital",
+  "name": "Baghdad Hospital Al Bishara",
+  "name_ar": "",
+  "lat": 33.3084872,
+  "lon": 44.4226626
+ },
+ {
+  "type": "hospital",
+  "name": "Baghdad Hospital Neurosurgical Center",
+  "name_ar": "",
+  "lat": 33.3349004,
+  "lon": 44.421359
+ },
+ {
+  "type": "hospital",
+  "name": "BAGHDAD HOSPITAL SAUDI ARABIAN RED CRESCENT FIELD",
+  "name_ar": "",
+  "lat": 33.273619,
+  "lon": 44.3564415
+ },
+ {
+  "type": "hospital",
+  "name": "BAGHDAD HOSPITAL AL HARTHIA",
+  "name_ar": "",
+  "lat": 33.3099812,
+  "lon": 44.3636714
+ },
+ {
+  "type": "hospital",
+  "name": "BAGHDAD HOSPITAL DAMASCUS",
+  "name_ar": "",
+  "lat": 33.3089849,
+  "lon": 44.3620178
+ },
+ {
+  "type": "hospital",
+  "name": "BAGHDAD HOSPITAL IBN AL NAFEES",
+  "name_ar": "",
+  "lat": 33.317173,
+  "lon": 44.4277802
+ },
+ {
+  "type": "hospital",
+  "name": "BAGHDAD HOSPITAL FOR NUCLEAR MEDICINE AL ISHAA",
+  "name_ar": "",
+  "lat": 33.3099375,
+  "lon": 44.4247252
+ },
+ {
+  "type": "hospital",
+  "name": "AL KARRADAH DRUG FACTORY AL SHAHEED",
+  "name_ar": "",
+  "lat": 33.3167807,
+  "lon": 44.4228128
+ },
+ {
+  "type": "hospital",
+  "name": "SABAT AT TAHRIR HOSPITAL CIV",
+  "name_ar": "",
+  "lat": 33.3332824,
+  "lon": 44.4000991
+ },
+ {
+  "type": "hospital",
+  "name": "BAGHDAD FACTORY SYRINGE",
+  "name_ar": "",
+  "lat": 33.3332354,
+  "lon": 44.3834031
+ },
+ {
+  "type": "hospital",
+  "name": "Baghdad Hospital for Obstetric Gynecology Al Baladi",
+  "name_ar": "",
+  "lat": 33.3334348,
+  "lon": 44.4168904
+ },
+ {
+  "type": "hospital",
+  "name": "BAGHDAD HOSPITAL AL CHALABI CHILDRENS",
+  "name_ar": "",
+  "lat": 33.2831838,
+  "lon": 44.3833829
+ },
+ {
+  "type": "hospital",
+  "name": "Baghdad Hospital for Nuclear Medicine Al Ishaa",
+  "name_ar": "",
+  "lat": 33.3333922,
+  "lon": 44.4169119
+ },
+ {
+  "type": "hospital",
+  "name": "Yarmouk Emergency Hospital",
+  "name_ar": "",
+  "lat": 33.2947721,
+  "lon": 44.3535554
+ },
+ {
+  "type": "hospital",
+  "name": "عيادة الدكتوره امل فتوحي",
+  "name_ar": "عيادة الدكتورة أمل فتوحي",
+  "lat": 33.3081195,
+  "lon": 44.4216794
+ },
+ {
+  "type": "police",
+  "name": "police station alsadon",
+  "name_ar": "مركز شرطة السعدون",
+  "lat": 33.3207943,
+  "lon": 44.418227
+ },
+ {
+  "type": "school",
+  "name": "اعدادية النضال",
+  "name_ar": "اعدادية النضال للبنين",
+  "lat": 33.3321293,
+  "lon": 44.4036851
+ },
+ {
+  "type": "hospital",
+  "name": "عياده الدكتور عباس الناجي",
+  "name_ar": "",
+  "lat": 33.3055107,
+  "lon": 44.3648473
+ },
+ {
+  "type": "police",
+  "name": "مديرية حماية السفارات الاصلي",
+  "name_ar": "",
+  "lat": 33.3176117,
+  "lon": 44.4184723
+ },
+ {
+  "type": "police",
+  "name": "سفارات الخضراء",
+  "name_ar": "",
+  "lat": 33.2941359,
+  "lon": 44.4225538
+ },
+ {
+  "type": "school",
+  "name": "اعدادية الامين للبنين",
+  "name_ar": "",
+  "lat": 33.2807179,
+  "lon": 44.3538279
+ },
+ {
+  "type": "school",
+  "name": "مدرسة الجولان الابتدائية",
+  "name_ar": "",
+  "lat": 33.2806046,
+  "lon": 44.3549206
+ },
+ {
+  "type": "police",
+  "name": "دائرة احوال المنصور",
+  "name_ar": "",
+  "lat": 33.3016112,
+  "lon": 44.354637
+ },
+ {
+  "type": "school",
+  "name": "مدرسه الحمزه",
+  "name_ar": "",
+  "lat": 33.2811529,
+  "lon": 44.3585748
+ },
+ {
+  "type": "school",
+  "name": "مدرسة قدموس الدوليه",
+  "name_ar": "",
+  "lat": 33.3203066,
+  "lon": 44.375846
+ },
+ {
+  "type": "school",
+  "name": "the english international school - baghdad",
+  "name_ar": "المدرسة الانكليزية الدولية - بغداد",
+  "lat": 33.2668481,
+  "lon": 44.3568185
+ },
+ {
+  "type": "school",
+  "name": "the english international school - baghdad",
+  "name_ar": "المدرسة الانكليزية الدولية - بغداد",
+  "lat": 33.266778,
+  "lon": 44.3568184
+ },
+ {
+  "type": "school",
+  "name": "متوسطة الكميت للبنين",
+  "name_ar": "",
+  "lat": 33.293105,
+  "lon": 44.4198797
+ },
+ {
+  "type": "school",
+  "name": "الثانوية الشرقية للبنات",
+  "name_ar": "",
+  "lat": 33.304707,
+  "lon": 44.427083
+ },
+ {
+  "type": "school",
+  "name": "ثانوية الامام الجواد الاهلية",
+  "name_ar": "",
+  "lat": 33.2971772,
+  "lon": 44.4287992
+ },
+ {
+  "type": "hospital",
+  "name": "عيادة الدكتور علي سعد العبيدي",
+  "name_ar": "",
+  "lat": 33.3289417,
+  "lon": 44.3461419
+ },
+ {
+  "type": "school",
+  "name": "ثانوية فرسان بغداد الاهلية للبنين",
+  "name_ar": "dirt",
+  "lat": 33.3215323,
+  "lon": 44.3511616
+ },
+ {
+  "type": "hospital",
+  "name": "National Center for AIDS",
+  "name_ar": "المركز الوطني للايدز",
+  "lat": 33.3164243,
+  "lon": 44.4296899
+ },
+ {
+  "type": "school",
+  "name": "ثانوية المنصور المسائية للبنات",
+  "name_ar": "",
+  "lat": 33.317916,
+  "lon": 44.3450884
+ },
+ {
+  "type": "school",
+  "name": "مدرسة النيل الابتدائية المختلطة",
+  "name_ar": "",
+  "lat": 33.3179221,
+  "lon": 44.3449965
+ },
+ {
+  "type": "police",
+  "name": "Police",
+  "name_ar": "",
+  "lat": 33.3152129,
+  "lon": 44.3668123
+ },
+ {
+  "type": "school",
+  "name": "الامام الجواد",
+  "name_ar": "",
+  "lat": 33.297735,
+  "lon": 44.4199369
+ },
+ {
+  "type": "police",
+  "name": "معسكر البيجية 1",
+  "name_ar": "",
+  "lat": 33.3219006,
+  "lon": 44.3652893
+ },
+ {
+  "type": "school",
+  "name": "اعدادية الهدى للبنات",
+  "name_ar": "",
+  "lat": 33.292553,
+  "lon": 44.411662
+ },
+ {
+  "type": "school",
+  "name": "ثانوية الكرادة الاهلية للبنات",
+  "name_ar": "",
+  "lat": 33.2903919,
+  "lon": 44.4117543
+ },
+ {
+  "type": "school",
+  "name": "ثانوية الكرادة الاهلية للبنين",
+  "name_ar": "",
+  "lat": 33.290982,
+  "lon": 44.4113623
+ },
+ {
+  "type": "school",
+  "name": "مدرسة بغداد الاهلية القادسية",
+  "name_ar": "",
+  "lat": 33.2828055,
+  "lon": 44.3563021
+ },
+ {
+  "type": "school",
+  "name": "مدارس الرازي الاهلية روضة و ابتدائية",
+  "name_ar": "",
+  "lat": 33.2664826,
+  "lon": 44.3559962
+ },
+ {
+  "type": "school",
+  "name": "مدرسة ابو الطبول",
+  "name_ar": "",
+  "lat": 33.2675365,
+  "lon": 44.3485258
+ },
+ {
+  "type": "school",
+  "name": "ثانوية البياع النموذجية",
+  "name_ar": "",
+  "lat": 33.2682548,
+  "lon": 44.3494309
+ },
+ {
+  "type": "school",
+  "name": "متوسطة الفرقان للبنين",
+  "name_ar": "",
+  "lat": 33.2673061,
+  "lon": 44.34886
+ },
+ {
+  "type": "school",
+  "name": "مدرسة شمس المعرفة",
+  "name_ar": "",
+  "lat": 33.27232,
+  "lon": 44.350043
+ },
+ {
+  "type": "school",
+  "name": "اعدادية المحبة للبنين",
+  "name_ar": "",
+  "lat": 33.2758354,
+  "lon": 44.3516039
+ },
+ {
+  "type": "school",
+  "name": "متوسطة المعتصم للبنين",
+  "name_ar": "",
+  "lat": 33.2758872,
+  "lon": 44.351223
+ },
+ {
+  "type": "hospital",
+  "name": "جمعية الهلال الاحمر في البياع",
+  "name_ar": "",
+  "lat": 33.2757487,
+  "lon": 44.3506465
+ },
+ {
+  "type": "school",
+  "name": "مدرسة حسان بن ثابت الأبتدائيه للبنين",
+  "name_ar": "",
+  "lat": 33.2762361,
+  "lon": 44.3507047
+ },
+ {
+  "type": "hospital",
+  "name": "اللجان الطبية في الكرخ",
+  "name_ar": "",
+  "lat": 33.2763294,
+  "lon": 44.3502423
+ },
+ {
+  "type": "school",
+  "name": "متوسطة نوارس بغداد الاهليه للبنين",
+  "name_ar": "",
+  "lat": 33.2740821,
+  "lon": 44.3492726
+ },
+ {
+  "type": "school",
+  "name": "مدرسة السندباد",
+  "name_ar": "",
+  "lat": 33.3056668,
+  "lon": 44.3519273
+ },
+ {
+  "type": "school",
+  "name": "مدرسة العراق",
+  "name_ar": "",
+  "lat": 33.3052457,
+  "lon": 44.3485144
+ },
+ {
+  "type": "police",
+  "name": "Police",
+  "name_ar": "",
+  "lat": 33.3054272,
+  "lon": 44.4016745
+ },
+ {
+  "type": "school",
+  "name": "مدرسة لبنان الابتدائية",
+  "name_ar": "",
+  "lat": 33.2987278,
+  "lon": 44.4180798
+ },
+ {
+  "type": "hospital",
+  "name": "مجمع الجادرية الطبي",
+  "name_ar": "",
+  "lat": 33.2856688,
+  "lon": 44.4011815
+ },
+ {
+  "type": "school",
+  "name": "ثانوية الكميت للبنين",
+  "name_ar": "",
+  "lat": 33.2926505,
+  "lon": 44.4177092
+ },
+ {
+  "type": "hospital",
+  "name": "مستشفى القصر الابيض 2",
+  "name_ar": "",
+  "lat": 33.320536,
+  "lon": 44.4213235
+ },
+ {
+  "type": "school",
+  "name": "الثانوية النظامية للبنين",
+  "name_ar": "",
+  "lat": 33.3206985,
+  "lon": 44.4201399
+ },
+ {
+  "type": "school",
+  "name": "مدرسة الجليل الابتدائية",
+  "name_ar": "",
+  "lat": 33.3214139,
+  "lon": 44.420142
+ },
+ {
+  "type": "hospital",
+  "name": "مستشفى القصر الابيض الاهلي",
+  "name_ar": "",
+  "lat": 33.3220989,
+  "lon": 44.420805
+ },
+ {
+  "type": "police",
+  "name": "مركز شرطة انتربول العراقية",
+  "name_ar": "",
+  "lat": 33.3186669,
+  "lon": 44.3972552
+ },
+ {
+  "type": "police",
+  "name": "Green Zone Gate",
+  "name_ar": "سيطرة المنطقة الخظراء",
+  "lat": 33.3189533,
+  "lon": 44.3970207
+ },
+ {
+  "type": "hospital",
+  "name": "عيادة الدكتور نعمان سرحان علي",
+  "name_ar": "",
+  "lat": 33.3114036,
+  "lon": 44.3663082
+ },
+ {
+  "type": "police",
+  "name": "هيئة",
+  "name_ar": "",
+  "lat": 33.3081126,
+  "lon": 44.3761948
+ },
+ {
+  "type": "hospital",
+  "name": "طؤري مستشفى اليرموك",
+  "name_ar": "",
+  "lat": 33.2948326,
+  "lon": 44.3536952
+ },
+ {
+  "type": "hospital",
+  "name": "مركز ابيض الطبي",
+  "name_ar": "",
+  "lat": 33.3086099,
+  "lon": 44.3667581
+ },
+ {
+  "type": "police",
+  "name": "شرطة الطاقة قسم المواد المعادة والمستهلكة",
+  "name_ar": "",
+  "lat": 33.2732273,
+  "lon": 44.4144067
+ },
+ {
+  "type": "hospital",
+  "name": "Baghdad HospitalIBN Al Haytham Opthalmology",
+  "name_ar": "مستشفى ابن الهيثم للعيون",
+  "lat": 33.313294972166375,
+  "lon": 44.42952720993755
+ },
+ {
+  "type": "hospital",
+  "name": "Ibn Sina Hospital",
+  "name_ar": "مستشفى ابن محمد الزماط",
+  "lat": 33.31119802297724,
+  "lon": 44.405738510479
+ },
+ {
+  "type": "hospital",
+  "name": "BAGHDAD BIOLOGICAL LABORATORIES YARMUK HOSPITAL",
+  "name_ar": "مستشفى اليرموك",
+  "lat": 33.29392470392258,
+  "lon": 44.352535683554855
+ },
+ {
+  "type": "hospital",
+  "name": "Al-Karama Hospital",
+  "name_ar": "مستشفى الكرامة العام",
+  "lat": 33.33102024848904,
+  "lon": 44.37885972359983
+ },
+ {
+  "type": "school",
+  "name": "School",
+  "name_ar": "",
+  "lat": 33.26683168266167,
+  "lon": 44.3466457818081
+ },
+ {
+  "type": "school",
+  "name": "School",
+  "name_ar": "",
+  "lat": 33.26778848265614,
+  "lon": 44.34918878795614
+ },
+ {
+  "type": "school",
+  "name": "School",
+  "name_ar": "",
+  "lat": 33.27169751959312,
+  "lon": 44.3530084532283
+ },
+ {
+  "type": "school",
+  "name": "School",
+  "name_ar": "",
+  "lat": 33.27606617753124,
+  "lon": 44.351609402156036
+ },
+ {
+  "type": "school",
+  "name": "School",
+  "name_ar": "",
+  "lat": 33.263543571994106,
+  "lon": 44.34424946782046
+ },
+ {
+  "type": "school",
+  "name": "School",
+  "name_ar": "",
+  "lat": 33.2654475735704,
+  "lon": 44.34551153786324
+ },
+ {
+  "type": "hospital",
+  "name": "مستشفى الجملة العصبية",
+  "name_ar": "",
+  "lat": 33.33442058298558,
+  "lon": 44.42116298406644
+ },
+ {
+  "type": "school",
+  "name": "School",
+  "name_ar": "",
+  "lat": 33.31783775486798,
+  "lon": 44.366911326627246
+ },
+ {
+  "type": "school",
+  "name": "متوسطة القادسية",
+  "name_ar": "",
+  "lat": 33.30768280897718,
+  "lon": 44.350335587279474
+ },
+ {
+  "type": "school",
+  "name": "ثانوية متميزات المنصور",
+  "name_ar": "",
+  "lat": 33.32138792311488,
+  "lon": 44.3550240788296
+ },
+ {
+  "type": "school",
+  "name": "مدرسة بور سعيد الابتدائية",
+  "name_ar": "",
+  "lat": 33.322317693702814,
+  "lon": 44.35558666194748
+ },
+ {
+  "type": "school",
+  "name": "مدرسة قرطبة",
+  "name_ar": "",
+  "lat": 33.320783149981715,
+  "lon": 44.35876472571233
+ },
+ {
+  "type": "school",
+  "name": "متوسطة المنصور للبنين",
+  "name_ar": "",
+  "lat": 33.316525269925314,
+  "lon": 44.362728366441495
+ },
+ {
+  "type": "school",
+  "name": "Primary School",
+  "name_ar": "",
+  "lat": 33.31713114993349,
+  "lon": 44.36342464036741
+ },
+ {
+  "type": "police",
+  "name": "مركز شرطة المامون - اليرموك",
+  "name_ar": "",
+  "lat": 33.29928366055809,
+  "lon": 44.35050798238736
+ },
+ {
+  "type": "hospital",
+  "name": "Ibn Al-Bitar Hospital",
+  "name_ar": "",
+  "lat": 33.32686176236197,
+  "lon": 44.388030489632804
+ },
+ {
+  "type": "school",
+  "name": "Redemption Middle School for Boys",
+  "name_ar": "متوسطة الفداء للبنين",
+  "lat": 33.28312076103229,
+  "lon": 44.35034117525613
+ },
+ {
+  "type": "police",
+  "name": "Police",
+  "name_ar": "",
+  "lat": 33.327942354904394,
+  "lon": 44.386930400237404
+ },
+ {
+  "type": "police",
+  "name": "Police",
+  "name_ar": "",
+  "lat": 33.321004377734326,
+  "lon": 44.353403353256866
+ },
+ {
+  "type": "school",
+  "name": "School",
+  "name_ar": "",
+  "lat": 33.30457506284311,
+  "lon": 44.36908998112048
+ },
+ {
+  "type": "school",
+  "name": "School",
+  "name_ar": "",
+  "lat": 33.31015109115999,
+  "lon": 44.36800201457201
+ },
+ {
+  "type": "school",
+  "name": "مدرسة الرصافي",
+  "name_ar": "",
+  "lat": 33.29312502201124,
+  "lon": 44.355123289106565
+ },
+ {
+  "type": "hospital",
+  "name": "المختبر الاستشاري الطبي",
+  "name_ar": "",
+  "lat": 33.29458859047749,
+  "lon": 44.35350788027926
+ },
+ {
+  "type": "hospital",
+  "name": "مركز امراض الدم",
+  "name_ar": "",
+  "lat": 33.29214414035574,
+  "lon": 44.352437367142024
+ },
+ {
+  "type": "police",
+  "name": "قيادة قوات الشرطة الاتحادية",
+  "name_ar": "",
+  "lat": 33.30493124725625,
+  "lon": 44.35971203495462
+ },
+ {
+  "type": "police",
+  "name": "Railway Security",
+  "name_ar": "شرطة سكك الحديد",
+  "lat": 33.32496022793644,
+  "lon": 44.38142324564375
+ },
+ {
+  "type": "hospital",
+  "name": "Red Crescent Hospital",
+  "name_ar": "مستشفى الهلال الاحمر",
+  "lat": 33.31702162637758,
+  "lon": 44.360087067470864
+ },
+ {
+  "type": "school",
+  "name": "اعدادية النضال",
+  "name_ar": "",
+  "lat": 33.300310724297745,
+  "lon": 44.35559516751091
+ },
+ {
+  "type": "hospital",
+  "name": "Saint Raphael Hospital",
+  "name_ar": "مستشفى القديس رافائيل",
+  "lat": 33.30790900476628,
+  "lon": 44.42278261965176
+ },
+ {
+  "type": "hospital",
+  "name": "Al-Andalus Hospital",
+  "name_ar": "مستشفى الأندلس الأهلي",
+  "lat": 33.31792288142313,
+  "lon": 44.41991562112573
+ },
+ {
+  "type": "school",
+  "name": "The Secondary School for the Distinguished in Harthiya",
+  "name_ar": "ثانوية المتميزين في الحارثية للبنين",
+  "lat": 33.310365097090965,
+  "lon": 44.367176103986374
+ },
+ {
+  "type": "school",
+  "name": "مدرسة 14 رمضان الابتدائية",
+  "name_ar": "",
+  "lat": 33.33617545356994,
+  "lon": 44.410420283544475
+ },
+ {
+  "type": "school",
+  "name": "متوسطة المعري",
+  "name_ar": "",
+  "lat": 33.33376583333333,
+  "lon": 44.354296033333334
+ },
+ {
+  "type": "school",
+  "name": "School",
+  "name_ar": "",
+  "lat": 33.31687962170775,
+  "lon": 44.34824373393108
+ },
+ {
+  "type": "school",
+  "name": "اعدادية الكندي",
+  "name_ar": "",
+  "lat": 33.302171949015644,
+  "lon": 44.36411010624513
+ },
+ {
+  "type": "hospital",
+  "name": "مستشفى الزيتون التخصصي",
+  "name_ar": "",
+  "lat": 33.311261677905605,
+  "lon": 44.366903528455445
+ },
+ {
+  "type": "school",
+  "name": "Al-Hijrah primary school",
+  "name_ar": "مدرسة الهجرة الابتدائية المختلطة",
+  "lat": 33.317397011297324,
+  "lon": 44.350253732464324
+ },
+ {
+  "type": "school",
+  "name": "School",
+  "name_ar": "",
+  "lat": 33.32675102567279,
+  "lon": 44.34588123923214
+ },
+ {
+  "type": "school",
+  "name": "School",
+  "name_ar": "",
+  "lat": 33.32635122432768,
+  "lon": 44.34586196065768
+ },
+ {
+  "type": "police",
+  "name": "Police",
+  "name_ar": "",
+  "lat": 33.32026584562436,
+  "lon": 44.35382127891845
+ },
+ {
+  "type": "school",
+  "name": "School",
+  "name_ar": "",
+  "lat": 33.33245625074652,
+  "lon": 44.40303306420901
+ },
+ {
+  "type": "hospital",
+  "name": "The German Hospital",
+  "name_ar": "المستشفى الالماني",
+  "lat": 33.28104203808387,
+  "lon": 44.39665900626601
+ },
+ {
+  "type": "hospital",
+  "name": "مستشفى ابن النفيس",
+  "name_ar": "",
+  "lat": 33.31812522492284,
+  "lon": 44.4282506819809
+ },
+ {
+  "type": "school",
+  "name": "Maysaloon Al-Karkh Primary School",
+  "name_ar": "مدرسة ميسلون الكرخ الابتدائية",
+  "lat": 33.3200864,
+  "lon": 44.38816065000001
+ },
+ {
+  "type": "school",
+  "name": "متوسطة القادسية للبنين",
+  "name_ar": "",
+  "lat": 33.29699786778454,
+  "lon": 44.354255191203656
+ },
+ {
+  "type": "school",
+  "name": "مدرسة عاصم بن ثابت",
+  "name_ar": "",
+  "lat": 33.32548493661776,
+  "lon": 44.349576025694546
+ }
+]

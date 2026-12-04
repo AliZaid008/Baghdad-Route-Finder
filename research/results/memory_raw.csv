@@ -1,0 +1,781 @@
+graph,algorithm,query_id,peak_memory_MB
+Baghdad-2km,Dijkstra,0,0.0901
+Baghdad-2km,Bidirectional Dijkstra,0,0.0718
+Baghdad-2km,A*,0,0.0917
+Baghdad-2km,BFS,0,0.0569
+Baghdad-2km,DFS,0,0.0686
+Baghdad-2km,Bellman-Ford,0,0.1152
+Baghdad-2km,Dijkstra,1,0.0906
+Baghdad-2km,Bidirectional Dijkstra,1,0.046
+Baghdad-2km,A*,1,0.0907
+Baghdad-2km,BFS,1,0.0292
+Baghdad-2km,DFS,1,0.039
+Baghdad-2km,Bellman-Ford,1,0.1152
+Baghdad-2km,Dijkstra,2,0.0398
+Baghdad-2km,Bidirectional Dijkstra,2,0.0171
+Baghdad-2km,A*,2,0.0254
+Baghdad-2km,BFS,2,0.0292
+Baghdad-2km,DFS,2,0.0146
+Baghdad-2km,Bellman-Ford,2,0.1152
+Baghdad-2km,Dijkstra,3,0.0237
+Baghdad-2km,Bidirectional Dijkstra,3,0.0238
+Baghdad-2km,A*,3,0.0114
+Baghdad-2km,BFS,3,0.0154
+Baghdad-2km,DFS,3,0.0686
+Baghdad-2km,Bellman-Ford,3,0.1152
+Baghdad-2km,Dijkstra,4,0.1448
+Baghdad-2km,Bidirectional Dijkstra,4,0.0715
+Baghdad-2km,A*,4,0.1481
+Baghdad-2km,BFS,4,0.0569
+Baghdad-2km,DFS,4,0.04
+Baghdad-2km,Bellman-Ford,4,0.1152
+Baghdad-2km,Dijkstra,5,0.0902
+Baghdad-2km,Bidirectional Dijkstra,5,0.0402
+Baghdad-2km,A*,5,0.0403
+Baghdad-2km,BFS,5,0.0292
+Baghdad-2km,DFS,5,0.014
+Baghdad-2km,Bellman-Ford,5,0.1152
+Baghdad-2km,Dijkstra,6,0.0242
+Baghdad-2km,Bidirectional Dijkstra,6,0.016
+Baghdad-2km,A*,6,0.0247
+Baghdad-2km,BFS,6,0.0084
+Baghdad-2km,DFS,6,0.0041
+Baghdad-2km,Bellman-Ford,6,0.1152
+Baghdad-2km,Dijkstra,7,0.038
+Baghdad-2km,Bidirectional Dijkstra,7,0.0318
+Baghdad-2km,A*,7,0.0389
+Baghdad-2km,BFS,7,0.0154
+Baghdad-2km,DFS,7,0.0142
+Baghdad-2km,Bellman-Ford,7,0.1152
+Baghdad-2km,Dijkstra,8,0.0896
+Baghdad-2km,Bidirectional Dijkstra,8,0.0586
+Baghdad-2km,A*,8,0.0913
+Baghdad-2km,BFS,8,0.0292
+Baghdad-2km,DFS,8,0.0408
+Baghdad-2km,Bellman-Ford,8,0.1152
+Baghdad-2km,Dijkstra,9,0.0898
+Baghdad-2km,Bidirectional Dijkstra,9,0.1232
+Baghdad-2km,A*,9,0.0924
+Baghdad-2km,BFS,9,0.0292
+Baghdad-2km,DFS,9,0.0405
+Baghdad-2km,Bellman-Ford,9,0.1152
+Baghdad-2km,Dijkstra,10,0.0902
+Baghdad-2km,Bidirectional Dijkstra,10,0.0404
+Baghdad-2km,A*,10,0.0417
+Baghdad-2km,BFS,10,0.0292
+Baghdad-2km,DFS,10,0.0392
+Baghdad-2km,Dijkstra,11,0.1446
+Baghdad-2km,Bidirectional Dijkstra,11,0.1196
+Baghdad-2km,A*,11,0.1467
+Baghdad-2km,BFS,11,0.0569
+Baghdad-2km,DFS,11,0.0398
+Baghdad-2km,Dijkstra,12,0.1447
+Baghdad-2km,Bidirectional Dijkstra,12,0.072
+Baghdad-2km,A*,12,0.0913
+Baghdad-2km,BFS,12,0.0569
+Baghdad-2km,DFS,12,0.0388
+Baghdad-2km,Dijkstra,13,0.0384
+Baghdad-2km,Bidirectional Dijkstra,13,0.0204
+Baghdad-2km,A*,13,0.025
+Baghdad-2km,BFS,13,0.0154
+Baghdad-2km,DFS,13,0.0141
+Baghdad-2km,Dijkstra,14,0.09
+Baghdad-2km,Bidirectional Dijkstra,14,0.0471
+Baghdad-2km,A*,14,0.0686
+Baghdad-2km,BFS,14,0.0292
+Baghdad-2km,DFS,14,0.0401
+Baghdad-2km,Dijkstra,15,0.0382
+Baghdad-2km,Bidirectional Dijkstra,15,0.0238
+Baghdad-2km,A*,15,0.0256
+Baghdad-2km,BFS,15,0.0154
+Baghdad-2km,DFS,15,0.0686
+Baghdad-2km,Dijkstra,16,0.0901
+Baghdad-2km,Bidirectional Dijkstra,16,0.0608
+Baghdad-2km,A*,16,0.0923
+Baghdad-2km,BFS,16,0.0292
+Baghdad-2km,DFS,16,0.0392
+Baghdad-2km,Dijkstra,17,0.0901
+Baghdad-2km,Bidirectional Dijkstra,17,0.0717
+Baghdad-2km,A*,17,0.0907
+Baghdad-2km,BFS,17,0.0292
+Baghdad-2km,DFS,17,0.0673
+Baghdad-2km,Dijkstra,18,0.0233
+Baghdad-2km,Bidirectional Dijkstra,18,0.0169
+Baghdad-2km,A*,18,0.0106
+Baghdad-2km,BFS,18,0.0046
+Baghdad-2km,DFS,18,0.0398
+Baghdad-2km,Dijkstra,19,0.09
+Baghdad-2km,Bidirectional Dijkstra,19,0.0472
+Baghdad-2km,A*,19,0.0926
+Baghdad-2km,BFS,19,0.0292
+Baghdad-2km,DFS,19,0.011
+Baghdad-2km,Dijkstra,20,0.0906
+Baghdad-2km,Bidirectional Dijkstra,20,0.0457
+Baghdad-2km,A*,20,0.0905
+Baghdad-2km,BFS,20,0.0292
+Baghdad-2km,DFS,20,0.0391
+Baghdad-2km,Dijkstra,21,0.0898
+Baghdad-2km,Bidirectional Dijkstra,21,0.046
+Baghdad-2km,A*,21,0.0411
+Baghdad-2km,BFS,21,0.0292
+Baghdad-2km,DFS,21,0.04
+Baghdad-2km,Dijkstra,22,0.0377
+Baghdad-2km,Bidirectional Dijkstra,22,0.0393
+Baghdad-2km,A*,22,0.0396
+Baghdad-2km,BFS,22,0.0154
+Baghdad-2km,DFS,22,0.0182
+Baghdad-2km,Dijkstra,23,0.1455
+Baghdad-2km,Bidirectional Dijkstra,23,0.0598
+Baghdad-2km,A*,23,0.0926
+Baghdad-2km,BFS,23,0.0569
+Baghdad-2km,DFS,23,0.0171
+Baghdad-2km,Dijkstra,24,0.0103
+Baghdad-2km,Bidirectional Dijkstra,24,0.0094
+Baghdad-2km,A*,24,0.0102
+Baghdad-2km,BFS,24,0.0084
+Baghdad-2km,DFS,24,0.0391
+Baghdad-2km,Dijkstra,25,0.0901
+Baghdad-2km,Bidirectional Dijkstra,25,0.0473
+Baghdad-2km,A*,25,0.0399
+Baghdad-2km,BFS,25,0.0292
+Baghdad-2km,DFS,25,0.0395
+Baghdad-2km,Dijkstra,26,0.0105
+Baghdad-2km,Bidirectional Dijkstra,26,0.0082
+Baghdad-2km,A*,26,0.0104
+Baghdad-2km,BFS,26,0.0029
+Baghdad-2km,DFS,26,0.0074
+Baghdad-2km,Dijkstra,27,0.0899
+Baghdad-2km,Bidirectional Dijkstra,27,0.046
+Baghdad-2km,A*,27,0.0412
+Baghdad-2km,BFS,27,0.0569
+Baghdad-2km,DFS,27,0.039
+Baghdad-2km,Dijkstra,28,0.0901
+Baghdad-2km,Bidirectional Dijkstra,28,0.0739
+Baghdad-2km,A*,28,0.0402
+Baghdad-2km,BFS,28,0.0292
+Baghdad-2km,DFS,28,0.0237
+Baghdad-2km,Dijkstra,29,0.0901
+Baghdad-2km,Bidirectional Dijkstra,29,0.0461
+Baghdad-2km,A*,29,0.0395
+Baghdad-2km,BFS,29,0.0292
+Baghdad-2km,DFS,29,0.0395
+Baghdad-2km,Dijkstra,30,0.0898
+Baghdad-2km,Bidirectional Dijkstra,30,0.0598
+Baghdad-2km,A*,30,0.0916
+Baghdad-2km,BFS,30,0.0292
+Baghdad-2km,DFS,30,0.0232
+Baghdad-2km,Dijkstra,31,0.0899
+Baghdad-2km,Bidirectional Dijkstra,31,0.0606
+Baghdad-2km,A*,31,0.039
+Baghdad-2km,BFS,31,0.0292
+Baghdad-2km,DFS,31,0.0231
+Baghdad-2km,Dijkstra,32,0.0906
+Baghdad-2km,Bidirectional Dijkstra,32,0.0722
+Baghdad-2km,A*,32,0.0933
+Baghdad-2km,BFS,32,0.0569
+Baghdad-2km,DFS,32,0.0395
+Baghdad-2km,Dijkstra,33,0.0897
+Baghdad-2km,Bidirectional Dijkstra,33,0.046
+Baghdad-2km,A*,33,0.0918
+Baghdad-2km,BFS,33,0.0292
+Baghdad-2km,DFS,33,0.0392
+Baghdad-2km,Dijkstra,34,0.0905
+Baghdad-2km,Bidirectional Dijkstra,34,0.0705
+Baghdad-2km,A*,34,0.0409
+Baghdad-2km,BFS,34,0.0292
+Baghdad-2km,DFS,34,0.04
+Baghdad-2km,Dijkstra,35,0.1457
+Baghdad-2km,Bidirectional Dijkstra,35,0.0594
+Baghdad-2km,A*,35,0.0913
+Baghdad-2km,BFS,35,0.0292
+Baghdad-2km,DFS,35,0.017
+Baghdad-2km,Dijkstra,36,0.0908
+Baghdad-2km,Bidirectional Dijkstra,36,0.0603
+Baghdad-2km,A*,36,0.0702
+Baghdad-2km,BFS,36,0.0292
+Baghdad-2km,DFS,36,0.0391
+Baghdad-2km,Dijkstra,37,0.0387
+Baghdad-2km,Bidirectional Dijkstra,37,0.0327
+Baghdad-2km,A*,37,0.0246
+Baghdad-2km,BFS,37,0.0154
+Baghdad-2km,DFS,37,0.01
+Baghdad-2km,Dijkstra,38,0.0378
+Baghdad-2km,Bidirectional Dijkstra,38,0.0201
+Baghdad-2km,A*,38,0.025
+Baghdad-2km,BFS,38,0.0154
+Baghdad-2km,DFS,38,0.0242
+Baghdad-2km,Dijkstra,39,0.0235
+Baghdad-2km,Bidirectional Dijkstra,39,0.0191
+Baghdad-2km,A*,39,0.0244
+Baghdad-2km,BFS,39,0.0084
+Baghdad-2km,DFS,39,0.0064
+Baghdad-2km,Dijkstra,40,0.0013
+Baghdad-2km,Bidirectional Dijkstra,40,0.0025
+Baghdad-2km,A*,40,0.0014
+Baghdad-2km,BFS,40,0.002
+Baghdad-2km,DFS,40,0.0014
+Baghdad-2km,Dijkstra,41,0.0899
+Baghdad-2km,Bidirectional Dijkstra,41,0.0463
+Baghdad-2km,A*,41,0.0921
+Baghdad-2km,BFS,41,0.0292
+Baghdad-2km,DFS,41,0.0397
+Baghdad-2km,Dijkstra,42,0.0702
+Baghdad-2km,Bidirectional Dijkstra,42,0.0325
+Baghdad-2km,A*,42,0.0394
+Baghdad-2km,BFS,42,0.0154
+Baghdad-2km,DFS,42,0.0241
+Baghdad-2km,Dijkstra,43,0.0236
+Baghdad-2km,Bidirectional Dijkstra,43,0.0172
+Baghdad-2km,A*,43,0.0115
+Baghdad-2km,BFS,43,0.0084
+Baghdad-2km,DFS,43,0.0056
+Baghdad-2km,Dijkstra,44,0.1451
+Baghdad-2km,Bidirectional Dijkstra,44,0.0594
+Baghdad-2km,A*,44,0.0931
+Baghdad-2km,BFS,44,0.0569
+Baghdad-2km,DFS,44,0.0673
+Baghdad-2km,Dijkstra,45,0.1444
+Baghdad-2km,Bidirectional Dijkstra,45,0.1231
+Baghdad-2km,A*,45,0.0929
+Baghdad-2km,BFS,45,0.0569
+Baghdad-2km,DFS,45,0.0396
+Baghdad-2km,Dijkstra,46,0.0894
+Baghdad-2km,Bidirectional Dijkstra,46,0.0723
+Baghdad-2km,A*,46,0.0918
+Baghdad-2km,BFS,46,0.0569
+Baghdad-2km,DFS,46,0.0396
+Baghdad-2km,Dijkstra,47,0.1453
+Baghdad-2km,Bidirectional Dijkstra,47,0.0605
+Baghdad-2km,A*,47,0.0926
+Baghdad-2km,BFS,47,0.0569
+Baghdad-2km,DFS,47,0.0698
+Baghdad-2km,Dijkstra,48,0.1454
+Baghdad-2km,Bidirectional Dijkstra,48,0.0742
+Baghdad-2km,A*,48,0.0936
+Baghdad-2km,BFS,48,0.0569
+Baghdad-2km,DFS,48,0.0391
+Baghdad-2km,Dijkstra,49,0.09
+Baghdad-2km,Bidirectional Dijkstra,49,0.0605
+Baghdad-2km,A*,49,0.039
+Baghdad-2km,BFS,49,0.0292
+Baghdad-2km,DFS,49,0.0392
+Baghdad-4km,Dijkstra,0,0.3584
+Baghdad-4km,Bidirectional Dijkstra,0,0.15
+Baghdad-4km,A*,0,0.1012
+Baghdad-4km,BFS,0,0.2233
+Baghdad-4km,DFS,0,0.2686
+Baghdad-4km,Bellman-Ford,0,0.462
+Baghdad-4km,Dijkstra,1,0.5765
+Baghdad-4km,Bidirectional Dijkstra,1,0.3631
+Baghdad-4km,A*,1,0.3617
+Baghdad-4km,BFS,1,0.1132
+Baghdad-4km,DFS,1,0.0808
+Baghdad-4km,Bellman-Ford,1,0.462
+Baghdad-4km,Dijkstra,2,0.3598
+Baghdad-4km,Bidirectional Dijkstra,2,0.1292
+Baghdad-4km,A*,2,0.0687
+Baghdad-4km,BFS,2,0.0574
+Baghdad-4km,DFS,2,0.0802
+Baghdad-4km,Bellman-Ford,2,0.462
+Baghdad-4km,Dijkstra,3,0.1469
+Baghdad-4km,Bidirectional Dijkstra,3,0.1744
+Baghdad-4km,A*,3,0.0947
+Baghdad-4km,BFS,3,0.1127
+Baghdad-4km,DFS,3,0.0445
+Baghdad-4km,Bellman-Ford,3,0.462
+Baghdad-4km,Dijkstra,4,0.3567
+Baghdad-4km,Bidirectional Dijkstra,4,0.1763
+Baghdad-4km,A*,4,0.1536
+Baghdad-4km,BFS,4,0.0569
+Baghdad-4km,DFS,4,0.259
+Baghdad-4km,Bellman-Ford,4,0.462
+Baghdad-4km,Dijkstra,5,0.1484
+Baghdad-4km,Bidirectional Dijkstra,5,0.1173
+Baghdad-4km,A*,5,0.0701
+Baghdad-4km,BFS,5,0.1127
+Baghdad-4km,DFS,5,0.0412
+Baghdad-4km,Bellman-Ford,5,0.462
+Baghdad-4km,Dijkstra,6,0.3572
+Baghdad-4km,Bidirectional Dijkstra,6,0.126
+Baghdad-4km,A*,6,0.1523
+Baghdad-4km,BFS,6,0.1127
+Baghdad-4km,DFS,6,0.1422
+Baghdad-4km,Bellman-Ford,6,0.462
+Baghdad-4km,Dijkstra,7,0.3571
+Baghdad-4km,Bidirectional Dijkstra,7,0.1781
+Baghdad-4km,A*,7,0.2807
+Baghdad-4km,BFS,7,0.2233
+Baghdad-4km,DFS,7,0.2673
+Baghdad-4km,Bellman-Ford,7,0.462
+Baghdad-4km,Dijkstra,8,0.3574
+Baghdad-4km,Bidirectional Dijkstra,8,0.127
+Baghdad-4km,A*,8,0.1495
+Baghdad-4km,BFS,8,0.0569
+Baghdad-4km,DFS,8,0.265
+Baghdad-4km,Bellman-Ford,8,0.462
+Baghdad-4km,Dijkstra,9,0.3572
+Baghdad-4km,Bidirectional Dijkstra,9,0.235
+Baghdad-4km,A*,9,0.15
+Baghdad-4km,BFS,9,0.1127
+Baghdad-4km,DFS,9,0.2603
+Baghdad-4km,Bellman-Ford,9,0.462
+Baghdad-4km,Dijkstra,10,0.3572
+Baghdad-4km,Bidirectional Dijkstra,10,0.2386
+Baghdad-4km,A*,10,0.3618
+Baghdad-4km,BFS,10,0.1127
+Baghdad-4km,DFS,10,0.257
+Baghdad-4km,Dijkstra,11,0.2792
+Baghdad-4km,Bidirectional Dijkstra,11,0.1264
+Baghdad-4km,A*,11,0.094
+Baghdad-4km,BFS,11,0.2233
+Baghdad-4km,DFS,11,0.0453
+Baghdad-4km,Dijkstra,12,0.3582
+Baghdad-4km,Bidirectional Dijkstra,12,0.1763
+Baghdad-4km,A*,12,0.1502
+Baghdad-4km,BFS,12,0.0569
+Baghdad-4km,DFS,12,0.1444
+Baghdad-4km,Dijkstra,13,0.1486
+Baghdad-4km,Bidirectional Dijkstra,13,0.1311
+Baghdad-4km,A*,13,0.1522
+Baghdad-4km,BFS,13,0.0569
+Baghdad-4km,DFS,13,0.1476
+Baghdad-4km,Dijkstra,14,0.356
+Baghdad-4km,Bidirectional Dijkstra,14,0.1308
+Baghdad-4km,A*,14,0.1539
+Baghdad-4km,BFS,14,0.0574
+Baghdad-4km,DFS,14,0.1462
+Baghdad-4km,Dijkstra,15,0.5783
+Baghdad-4km,Bidirectional Dijkstra,15,0.4415
+Baghdad-4km,A*,15,0.5842
+Baghdad-4km,BFS,15,0.2233
+Baghdad-4km,DFS,15,0.0748
+Baghdad-4km,Dijkstra,16,0.151
+Baghdad-4km,Bidirectional Dijkstra,16,0.0484
+Baghdad-4km,A*,16,0.0422
+Baghdad-4km,BFS,16,0.0292
+Baghdad-4km,DFS,16,0.1453
+Baghdad-4km,Dijkstra,17,0.3559
+Baghdad-4km,Bidirectional Dijkstra,17,0.1095
+Baghdad-4km,A*,17,0.1516
+Baghdad-4km,BFS,17,0.0569
+Baghdad-4km,DFS,17,0.2689
+Baghdad-4km,Dijkstra,18,0.0232
+Baghdad-4km,Bidirectional Dijkstra,18,0.016
+Baghdad-4km,A*,18,0.011
+Baghdad-4km,BFS,18,0.0084
+Baghdad-4km,DFS,18,0.0085
+Baghdad-4km,Dijkstra,19,0.3571
+Baghdad-4km,Bidirectional Dijkstra,19,0.2315
+Baghdad-4km,A*,19,0.1571
+Baghdad-4km,BFS,19,0.2233
+Baghdad-4km,DFS,19,0.146
+Baghdad-4km,Dijkstra,20,0.0237
+Baghdad-4km,Bidirectional Dijkstra,20,0.0116
+Baghdad-4km,A*,20,0.0107
+Baghdad-4km,BFS,20,0.0043
+Baghdad-4km,DFS,20,0.0163
+Baghdad-4km,Dijkstra,21,0.5756
+Baghdad-4km,Bidirectional Dijkstra,21,0.2755
+Baghdad-4km,A*,21,0.3668
+Baghdad-4km,BFS,21,0.2233
+Baghdad-4km,DFS,21,0.0707
+Baghdad-4km,Dijkstra,22,0.358
+Baghdad-4km,Bidirectional Dijkstra,22,0.1259
+Baghdad-4km,A*,22,0.1555
+Baghdad-4km,BFS,22,0.2233
+Baghdad-4km,DFS,22,0.0498
+Baghdad-4km,Dijkstra,23,0.5758
+Baghdad-4km,Bidirectional Dijkstra,23,0.1819
+Baghdad-4km,A*,23,0.3613
+Baghdad-4km,BFS,23,0.2238
+Baghdad-4km,DFS,23,0.1467
+Baghdad-4km,Dijkstra,24,0.0246
+Baghdad-4km,Bidirectional Dijkstra,24,0.0134
+Baghdad-4km,A*,24,0.0106
+Baghdad-4km,BFS,24,0.0084
+Baghdad-4km,DFS,24,0.0258
+Baghdad-4km,Dijkstra,25,0.1486
+Baghdad-4km,Bidirectional Dijkstra,25,0.0586
+Baghdad-4km,A*,25,0.094
+Baghdad-4km,BFS,25,0.0292
+Baghdad-4km,DFS,25,0.043
+Baghdad-4km,Dijkstra,26,0.5752
+Baghdad-4km,Bidirectional Dijkstra,26,0.2793
+Baghdad-4km,A*,26,0.36
+Baghdad-4km,BFS,26,0.2233
+Baghdad-4km,DFS,26,0.079
+Baghdad-4km,Dijkstra,27,0.5782
+Baghdad-4km,Bidirectional Dijkstra,27,0.1814
+Baghdad-4km,A*,27,0.3619
+Baghdad-4km,BFS,27,0.1127
+Baghdad-4km,DFS,27,0.0468
+Baghdad-4km,Dijkstra,28,0.1459
+Baghdad-4km,Bidirectional Dijkstra,28,0.1829
+Baghdad-4km,A*,28,0.1501
+Baghdad-4km,BFS,28,0.0569
+Baghdad-4km,DFS,28,0.0287
+Baghdad-4km,Dijkstra,29,0.5761
+Baghdad-4km,Bidirectional Dijkstra,29,0.3632
+Baghdad-4km,A*,29,0.583
+Baghdad-4km,BFS,29,0.2233
+Baghdad-4km,DFS,29,0.1475
+Baghdad-4km,Dijkstra,30,0.5763
+Baghdad-4km,Bidirectional Dijkstra,30,0.3901
+Baghdad-4km,A*,30,0.3631
+Baghdad-4km,BFS,30,0.2233
+Baghdad-4km,DFS,30,0.2646
+Baghdad-4km,Dijkstra,31,0.1457
+Baghdad-4km,Bidirectional Dijkstra,31,0.129
+Baghdad-4km,A*,31,0.0942
+Baghdad-4km,BFS,31,0.1127
+Baghdad-4km,DFS,31,0.1523
+Baghdad-4km,Dijkstra,32,0.3564
+Baghdad-4km,Bidirectional Dijkstra,32,0.2246
+Baghdad-4km,A*,32,0.3641
+Baghdad-4km,BFS,32,0.1127
+Baghdad-4km,DFS,32,0.1479
+Baghdad-4km,Dijkstra,33,0.5761
+Baghdad-4km,Bidirectional Dijkstra,33,0.3926
+Baghdad-4km,A*,33,0.3627
+Baghdad-4km,BFS,33,0.2233
+Baghdad-4km,DFS,33,0.0461
+Baghdad-4km,Dijkstra,34,0.0918
+Baghdad-4km,Bidirectional Dijkstra,34,0.0536
+Baghdad-4km,A*,34,0.04
+Baghdad-4km,BFS,34,0.0292
+Baghdad-4km,DFS,34,0.1485
+Baghdad-4km,Dijkstra,35,0.0924
+Baghdad-4km,Bidirectional Dijkstra,35,0.024
+Baghdad-4km,A*,35,0.0255
+Baghdad-4km,BFS,35,0.0154
+Baghdad-4km,DFS,35,0.148
+Baghdad-4km,Dijkstra,36,0.5782
+Baghdad-4km,Bidirectional Dijkstra,36,0.1285
+Baghdad-4km,A*,36,0.3627
+Baghdad-4km,BFS,36,0.2238
+Baghdad-4km,DFS,36,0.0459
+Baghdad-4km,Dijkstra,37,0.0932
+Baghdad-4km,Bidirectional Dijkstra,37,0.0347
+Baghdad-4km,A*,37,0.0403
+Baghdad-4km,BFS,37,0.0574
+Baghdad-4km,DFS,37,0.1484
+Baghdad-4km,Dijkstra,38,0.1502
+Baghdad-4km,Bidirectional Dijkstra,38,0.0596
+Baghdad-4km,A*,38,0.094
+Baghdad-4km,BFS,38,0.0574
+Baghdad-4km,DFS,38,0.1483
+Baghdad-4km,Dijkstra,39,0.1509
+Baghdad-4km,Bidirectional Dijkstra,39,0.0492
+Baghdad-4km,A*,39,0.0964
+Baghdad-4km,BFS,39,0.0574
+Baghdad-4km,DFS,39,0.1481
+Baghdad-4km,Dijkstra,40,0.0922
+Baghdad-4km,Bidirectional Dijkstra,40,0.0404
+Baghdad-4km,A*,40,0.0408
+Baghdad-4km,BFS,40,0.0574
+Baghdad-4km,DFS,40,0.1455
+Baghdad-4km,Dijkstra,41,0.5754
+Baghdad-4km,Bidirectional Dijkstra,41,0.2757
+Baghdad-4km,A*,41,0.3644
+Baghdad-4km,BFS,41,0.2233
+Baghdad-4km,DFS,41,0.2632
+Baghdad-4km,Dijkstra,42,0.3576
+Baghdad-4km,Bidirectional Dijkstra,42,0.1801
+Baghdad-4km,A*,42,0.1539
+Baghdad-4km,BFS,42,0.1127
+Baghdad-4km,DFS,42,0.1477
+Baghdad-4km,Dijkstra,43,0.357
+Baghdad-4km,Bidirectional Dijkstra,43,0.1777
+Baghdad-4km,A*,43,0.15
+Baghdad-4km,BFS,43,0.1127
+Baghdad-4km,DFS,43,0.1493
+Baghdad-4km,Dijkstra,44,0.1491
+Baghdad-4km,Bidirectional Dijkstra,44,0.0911
+Baghdad-4km,A*,44,0.0267
+Baghdad-4km,BFS,44,0.0574
+Baghdad-4km,DFS,44,0.1501
+Baghdad-4km,Dijkstra,45,0.148
+Baghdad-4km,Bidirectional Dijkstra,45,0.0724
+Baghdad-4km,A*,45,0.0944
+Baghdad-4km,BFS,45,0.1127
+Baghdad-4km,DFS,45,0.1483
+Baghdad-4km,Dijkstra,46,0.3584
+Baghdad-4km,Bidirectional Dijkstra,46,0.2332
+Baghdad-4km,A*,46,0.1529
+Baghdad-4km,BFS,46,0.1127
+Baghdad-4km,DFS,46,0.2741
+Baghdad-4km,Dijkstra,47,0.3556
+Baghdad-4km,Bidirectional Dijkstra,47,0.177
+Baghdad-4km,A*,47,0.1538
+Baghdad-4km,BFS,47,0.1127
+Baghdad-4km,DFS,47,0.081
+Baghdad-4km,Dijkstra,48,0.3595
+Baghdad-4km,Bidirectional Dijkstra,48,0.2314
+Baghdad-4km,A*,48,0.1548
+Baghdad-4km,BFS,48,0.2233
+Baghdad-4km,DFS,48,0.2712
+Baghdad-4km,Dijkstra,49,0.357
+Baghdad-4km,Bidirectional Dijkstra,49,0.2265
+Baghdad-4km,A*,49,0.1605
+Baghdad-4km,BFS,49,0.1127
+Baghdad-4km,DFS,49,0.0404
+Baghdad-6km,Dijkstra,0,0.3591
+Baghdad-6km,Bidirectional Dijkstra,0,0.0723
+Baghdad-6km,A*,0,0.1523
+Baghdad-6km,BFS,0,0.0574
+Baghdad-6km,DFS,0,0.5716
+Baghdad-6km,Bellman-Ford,0,0.9533
+Baghdad-6km,Dijkstra,1,0.0908
+Baghdad-6km,Bidirectional Dijkstra,1,0.0474
+Baghdad-6km,A*,1,0.0399
+Baghdad-6km,BFS,1,0.0292
+Baghdad-6km,DFS,1,0.3028
+Baghdad-6km,Bellman-Ford,1,0.9533
+Baghdad-6km,Dijkstra,2,0.5806
+Baghdad-6km,Bidirectional Dijkstra,2,0.2224
+Baghdad-6km,A*,2,0.1536
+Baghdad-6km,BFS,2,0.2238
+Baghdad-6km,DFS,2,0.5737
+Baghdad-6km,Bellman-Ford,2,0.9533
+Baghdad-6km,Dijkstra,3,0.1488
+Baghdad-6km,Bidirectional Dijkstra,3,0.0742
+Baghdad-6km,A*,3,0.0717
+Baghdad-6km,BFS,3,0.1127
+Baghdad-6km,DFS,3,0.0907
+Baghdad-6km,Bellman-Ford,3,0.9533
+Baghdad-6km,Dijkstra,4,0.355
+Baghdad-6km,Bidirectional Dijkstra,4,0.1832
+Baghdad-6km,A*,4,0.0922
+Baghdad-6km,BFS,4,0.1132
+Baghdad-6km,DFS,4,0.5577
+Baghdad-6km,Bellman-Ford,4,0.9533
+Baghdad-6km,Dijkstra,5,0.5778
+Baghdad-6km,Bidirectional Dijkstra,5,0.4898
+Baghdad-6km,A*,5,0.3648
+Baghdad-6km,BFS,5,0.2238
+Baghdad-6km,DFS,5,0.5742
+Baghdad-6km,Bellman-Ford,5,0.9533
+Baghdad-6km,Dijkstra,6,1.0896
+Baghdad-6km,Bidirectional Dijkstra,6,0.4249
+Baghdad-6km,A*,6,0.3623
+Baghdad-6km,BFS,6,0.2238
+Baghdad-6km,DFS,6,0.5747
+Baghdad-6km,Bellman-Ford,6,0.9533
+Baghdad-6km,Dijkstra,7,0.0241
+Baghdad-6km,Bidirectional Dijkstra,7,0.0213
+Baghdad-6km,A*,7,0.0115
+Baghdad-6km,BFS,7,0.0084
+Baghdad-6km,DFS,7,0.5508
+Baghdad-6km,Bellman-Ford,7,0.9533
+Baghdad-6km,Dijkstra,8,1.4164
+Baghdad-6km,Bidirectional Dijkstra,8,0.6867
+Baghdad-6km,A*,8,0.5939
+Baghdad-6km,BFS,8,0.4461
+Baghdad-6km,DFS,8,0.2941
+Baghdad-6km,Bellman-Ford,8,0.9533
+Baghdad-6km,Dijkstra,9,0.1499
+Baghdad-6km,Bidirectional Dijkstra,9,0.0765
+Baghdad-6km,A*,9,0.0425
+Baghdad-6km,BFS,9,0.1132
+Baghdad-6km,DFS,9,0.2988
+Baghdad-6km,Bellman-Ford,9,0.9533
+Baghdad-6km,Dijkstra,10,1.4173
+Baghdad-6km,Bidirectional Dijkstra,10,0.7271
+Baghdad-6km,A*,10,0.599
+Baghdad-6km,BFS,10,0.4461
+Baghdad-6km,DFS,10,0.5712
+Baghdad-6km,Dijkstra,11,1.4191
+Baghdad-6km,Bidirectional Dijkstra,11,0.4917
+Baghdad-6km,A*,11,0.3607
+Baghdad-6km,BFS,11,0.2238
+Baghdad-6km,DFS,11,0.5588
+Baghdad-6km,Dijkstra,12,1.4122
+Baghdad-6km,Bidirectional Dijkstra,12,0.9181
+Baghdad-6km,A*,12,0.5996
+Baghdad-6km,BFS,12,0.4461
+Baghdad-6km,DFS,12,0.5813
+Baghdad-6km,Dijkstra,13,0.1495
+Baghdad-6km,Bidirectional Dijkstra,13,0.0745
+Baghdad-6km,A*,13,0.0935
+Baghdad-6km,BFS,13,0.1127
+Baghdad-6km,DFS,13,0.5786
+Baghdad-6km,Dijkstra,14,1.4113
+Baghdad-6km,Bidirectional Dijkstra,14,0.9266
+Baghdad-6km,A*,14,1.4319
+Baghdad-6km,BFS,14,0.4461
+Baghdad-6km,DFS,14,0.3181
+Baghdad-6km,Dijkstra,15,0.3596
+Baghdad-6km,Bidirectional Dijkstra,15,0.3677
+Baghdad-6km,A*,15,0.1526
+Baghdad-6km,BFS,15,0.0574
+Baghdad-6km,DFS,15,0.083
+Baghdad-6km,Dijkstra,16,1.4123
+Baghdad-6km,Bidirectional Dijkstra,16,0.4907
+Baghdad-6km,A*,16,0.5885
+Baghdad-6km,BFS,16,0.4461
+Baghdad-6km,DFS,16,0.5799
+Baghdad-6km,Dijkstra,17,0.5825
+Baghdad-6km,Bidirectional Dijkstra,17,0.2867
+Baghdad-6km,A*,17,0.3692
+Baghdad-6km,BFS,17,0.4456
+Baghdad-6km,DFS,17,0.5539
+Baghdad-6km,Dijkstra,18,1.1032
+Baghdad-6km,Bidirectional Dijkstra,18,0.1777
+Baghdad-6km,A*,18,0.3628
+Baghdad-6km,BFS,18,0.2244
+Baghdad-6km,DFS,18,0.5694
+Baghdad-6km,Dijkstra,19,0.3586
+Baghdad-6km,Bidirectional Dijkstra,19,0.0606
+Baghdad-6km,A*,19,0.0407
+Baghdad-6km,BFS,19,0.0154
+Baghdad-6km,DFS,19,0.5726
+Baghdad-6km,Dijkstra,20,0.0924
+Baghdad-6km,Bidirectional Dijkstra,20,0.0625
+Baghdad-6km,A*,20,0.0402
+Baghdad-6km,BFS,20,0.0292
+Baghdad-6km,DFS,20,0.3113
+Baghdad-6km,Dijkstra,21,0.3591
+Baghdad-6km,Bidirectional Dijkstra,21,0.1231
+Baghdad-6km,A*,21,0.1523
+Baghdad-6km,BFS,21,0.1132
+Baghdad-6km,DFS,21,0.0448
+Baghdad-6km,Dijkstra,22,1.4147
+Baghdad-6km,Bidirectional Dijkstra,22,0.7007
+Baghdad-6km,A*,22,0.6005
+Baghdad-6km,BFS,22,0.2238
+Baghdad-6km,DFS,22,0.3204
+Baghdad-6km,Dijkstra,23,1.42
+Baghdad-6km,Bidirectional Dijkstra,23,0.4133
+Baghdad-6km,A*,23,0.3656
+Baghdad-6km,BFS,23,0.4466
+Baghdad-6km,DFS,23,0.1767
+Baghdad-6km,Dijkstra,24,0.3593
+Baghdad-6km,Bidirectional Dijkstra,24,0.1856
+Baghdad-6km,A*,24,0.1531
+Baghdad-6km,BFS,24,0.0574
+Baghdad-6km,DFS,24,0.1594
+Baghdad-6km,Dijkstra,25,0.5858
+Baghdad-6km,Bidirectional Dijkstra,25,0.174
+Baghdad-6km,A*,25,0.3634
+Baghdad-6km,BFS,25,0.2244
+Baghdad-6km,DFS,25,0.5534
+Baghdad-6km,Dijkstra,26,0.5792
+Baghdad-6km,Bidirectional Dijkstra,26,0.2894
+Baghdad-6km,A*,26,0.3665
+Baghdad-6km,BFS,26,0.4456
+Baghdad-6km,DFS,26,0.1559
+Baghdad-6km,Dijkstra,27,0.1494
+Baghdad-6km,Bidirectional Dijkstra,27,0.1036
+Baghdad-6km,A*,27,0.1524
+Baghdad-6km,BFS,27,0.0569
+Baghdad-6km,DFS,27,0.0178
+Baghdad-6km,Dijkstra,28,1.4106
+Baghdad-6km,Bidirectional Dijkstra,28,0.9128
+Baghdad-6km,A*,28,1.4204
+Baghdad-6km,BFS,28,0.4461
+Baghdad-6km,DFS,28,0.3056
+Baghdad-6km,Dijkstra,29,0.5769
+Baghdad-6km,Bidirectional Dijkstra,29,0.4954
+Baghdad-6km,A*,29,0.3623
+Baghdad-6km,BFS,29,0.2233
+Baghdad-6km,DFS,29,0.5651
+Baghdad-6km,Dijkstra,30,1.4165
+Baghdad-6km,Bidirectional Dijkstra,30,0.2916
+Baghdad-6km,A*,30,0.3627
+Baghdad-6km,BFS,30,0.4461
+Baghdad-6km,DFS,30,0.5836
+Baghdad-6km,Dijkstra,31,1.4118
+Baghdad-6km,Bidirectional Dijkstra,31,0.6935
+Baghdad-6km,A*,31,0.5912
+Baghdad-6km,BFS,31,0.4456
+Baghdad-6km,DFS,31,0.1808
+Baghdad-6km,Dijkstra,32,1.4164
+Baghdad-6km,Bidirectional Dijkstra,32,0.4914
+Baghdad-6km,A*,32,0.3672
+Baghdad-6km,BFS,32,0.4461
+Baghdad-6km,DFS,32,0.5736
+Baghdad-6km,Dijkstra,33,1.4119
+Baghdad-6km,Bidirectional Dijkstra,33,0.6807
+Baghdad-6km,A*,33,0.5861
+Baghdad-6km,BFS,33,0.2238
+Baghdad-6km,DFS,33,0.2998
+Baghdad-6km,Dijkstra,34,1.4122
+Baghdad-6km,Bidirectional Dijkstra,34,0.4924
+Baghdad-6km,A*,34,0.5943
+Baghdad-6km,BFS,34,0.4461
+Baghdad-6km,DFS,34,0.2997
+Baghdad-6km,Dijkstra,35,1.4179
+Baghdad-6km,Bidirectional Dijkstra,35,0.4862
+Baghdad-6km,A*,35,0.5903
+Baghdad-6km,BFS,35,0.4461
+Baghdad-6km,DFS,35,0.5647
+Baghdad-6km,Dijkstra,36,0.3579
+Baghdad-6km,Bidirectional Dijkstra,36,0.1816
+Baghdad-6km,A*,36,0.1558
+Baghdad-6km,BFS,36,0.4471
+Baghdad-6km,DFS,36,0.5447
+Baghdad-6km,Dijkstra,37,1.4179
+Baghdad-6km,Bidirectional Dijkstra,37,0.4936
+Baghdad-6km,A*,37,0.3659
+Baghdad-6km,BFS,37,0.4461
+Baghdad-6km,DFS,37,0.1622
+Baghdad-6km,Dijkstra,38,0.0926
+Baghdad-6km,Bidirectional Dijkstra,38,0.0448
+Baghdad-6km,A*,38,0.0397
+Baghdad-6km,BFS,38,0.0292
+Baghdad-6km,DFS,38,0.1614
+Baghdad-6km,Dijkstra,39,1.4106
+Baghdad-6km,Bidirectional Dijkstra,39,0.6356
+Baghdad-6km,A*,39,0.5926
+Baghdad-6km,BFS,39,0.4461
+Baghdad-6km,DFS,39,0.5483
+Baghdad-6km,Dijkstra,40,1.4249
+Baghdad-6km,Bidirectional Dijkstra,40,0.4865
+Baghdad-6km,A*,40,0.3767
+Baghdad-6km,BFS,40,0.4466
+Baghdad-6km,DFS,40,0.5466
+Baghdad-6km,Dijkstra,41,0.578
+Baghdad-6km,Bidirectional Dijkstra,41,0.2393
+Baghdad-6km,A*,41,0.3623
+Baghdad-6km,BFS,41,0.1127
+Baghdad-6km,DFS,41,0.0869
+Baghdad-6km,Dijkstra,42,0.5764
+Baghdad-6km,Bidirectional Dijkstra,42,0.5
+Baghdad-6km,A*,42,0.3628
+Baghdad-6km,BFS,42,0.4456
+Baghdad-6km,DFS,42,0.3199
+Baghdad-6km,Dijkstra,43,0.1491
+Baghdad-6km,Bidirectional Dijkstra,43,0.0607
+Baghdad-6km,A*,43,0.0932
+Baghdad-6km,BFS,43,0.0574
+Baghdad-6km,DFS,43,0.5824
+Baghdad-6km,Dijkstra,44,1.4174
+Baghdad-6km,Bidirectional Dijkstra,44,0.4975
+Baghdad-6km,A*,44,0.3738
+Baghdad-6km,BFS,44,0.4456
+Baghdad-6km,DFS,44,0.1812
+Baghdad-6km,Dijkstra,45,0.1506
+Baghdad-6km,Bidirectional Dijkstra,45,0.0599
+Baghdad-6km,A*,45,0.0938
+Baghdad-6km,BFS,45,0.0292
+Baghdad-6km,DFS,45,0.5545
+Baghdad-6km,Dijkstra,46,0.3633
+Baghdad-6km,Bidirectional Dijkstra,46,0.1833
+Baghdad-6km,A*,46,0.0923
+Baghdad-6km,BFS,46,0.1132
+Baghdad-6km,DFS,46,0.0894
+Baghdad-6km,Dijkstra,47,1.4204
+Baghdad-6km,Bidirectional Dijkstra,47,0.2908
+Baghdad-6km,A*,47,0.6031
+Baghdad-6km,BFS,47,0.2249
+Baghdad-6km,DFS,47,0.5686
+Baghdad-6km,Dijkstra,48,1.421
+Baghdad-6km,Bidirectional Dijkstra,48,0.7003
+Baghdad-6km,A*,48,0.6003
+Baghdad-6km,BFS,48,0.4466
+Baghdad-6km,DFS,48,0.1729
+Baghdad-6km,Dijkstra,49,0.1473
+Baghdad-6km,Bidirectional Dijkstra,49,0.3735
+Baghdad-6km,A*,49,0.0944
+Baghdad-6km,BFS,49,0.0574
+Baghdad-6km,DFS,49,0.5578
