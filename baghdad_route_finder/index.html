@@ -999,7 +999,24 @@ const trails = new Trails().addTo(map);
 /* ---------------- helpers ---------------- */
 // Served by app.py -> same address. Opened any other way (file, preview) -> talk to localhost:5000
 const API = (location.protocol.startsWith("http") && location.port === "5000") ? "" : "http://localhost:5000";
+// On GitHub Pages there is no server: app.py and pathfinder.py run in the browser instead (web/worker.js).
+// Add ?browser to the address to try that mode anywhere.
+const IN_BROWSER = /\.github\.io$/.test(location.hostname) || new URLSearchParams(location.search).has("browser");
+let pyWorker, pyNext = 0;
+const pyWaiting = new Map();
+function pyCall(url, body) {
+  if (!pyWorker) {
+    pyWorker = new Worker("web/worker.js");
+    pyWorker.onmessage = ({ data }) => { pyWaiting.get(data.id)?.(data); pyWaiting.delete(data.id); };
+  }
+  return new Promise(done => { const id = ++pyNext; pyWaiting.set(id, done); pyWorker.postMessage({ id, path: url, body }); });
+}
 async function api(url, body) {
+  if (IN_BROWSER) {
+    const { code, data } = await pyCall(url, body);
+    if (code >= 400) { const e = new Error(data.error || data.status || String(code)); e.loading = !!data.loading; throw e; }
+    return data;
+  }
   const res = await fetch(API + url, body ? { method: "POST", headers: { "Content-Type": "application/json" }, body: JSON.stringify(body) } : {});
   const data = await res.json().catch(() => ({}));
   if (!res.ok) { const e = new Error(data.error || data.status || `${res.status} ${res.statusText}`); e.loading = !!data.loading; throw e; }
@@ -1155,7 +1172,7 @@ async function getInfo() {
           note.querySelector("p").textContent = err.message; note.querySelector("code").style.display = "none"; }
       }
       if (err.message.includes("Could not load")) throw err;
-      await wait(2500);
+      await wait(IN_BROWSER ? 600 : 2500);
     }
   }
 }

@@ -9,6 +9,9 @@ A web app on the real road network of Central Baghdad (about 12 × 12 km).
 pip install -r requirements.txt
 python app.py
 ```
+Or use it online without installing anything: https://alizaid008.github.io/Baghdad-Route-Finder/
+(the same Python code, running in the browser; see `web/`).
+
 Keep the terminal open. The browser opens `http://localhost:5000` by itself
 (open it in Edge or Chrome if it doesn't).
 The **first run downloads the map** (a few minutes) into the `maps` folder.

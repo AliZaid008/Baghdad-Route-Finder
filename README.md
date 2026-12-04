@@ -2,9 +2,19 @@
 
 Find the fastest way across Baghdad on its real streets, and watch five graph algorithms race to find it.
 
+**Live site:** https://alizaid008.github.io/Baghdad-Route-Finder/
+
 A web app built on the real OpenStreetMap road network of central Baghdad (about 12 × 12 km), made for the Data Structures course at the College of Artificial Intelligence, University of Baghdad. Every algorithm is written by hand in Python, and every route runs on real junctions and one-way streets.
 
 ![Route from Yarmouk Emergency Hospital to Saint Raphael Hospital, found by Bidirectional Dijkstra](docs/route.png)
+
+## How the live site works
+
+GitHub Pages cannot run a Python server, so the live site runs the same `app.py` and
+`pathfinder.py` inside the browser with [Pyodide](https://pyodide.org) (Python compiled to
+WebAssembly). The map is loaded from `web/central_baghdad_6000m.json`, a compact copy of the
+saved OpenStreetMap graph made by `web/export_map.py`. The answers are the same as the local
+server's, road for road. The first visit takes a few seconds while Python loads.
 
 ## What it does
 
